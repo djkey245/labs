@@ -102,3 +102,6 @@ vr-ar-technologies/lab-*/submission/AR_Lab7/*.csproj
 vr-ar-technologies/lab-*/submission/AR_Lab7/*.slnx
 vr-ar-technologies/lab-*/submission/AR_Lab7/*.sln
 vr-ar-technologies/lab-07/src/
+licensing-certification/.venv/
+licensing-certification/**/src/preview/
+licensing-certification/materials/
