@@ -1,0 +1,6 @@
+mode,chunks,time_s,speedup
+sequential,1,0.0651,1.000
+mapreduce,2,0.0787,0.827
+mapreduce,4,0.0540,1.204
+mapreduce,10,0.0434,1.500
+mapreduce,20,0.0392,1.660

@@ -1,0 +1,11 @@
+[client] sum_squares(100)=338350 [pool-1-thread-1]
+[client] sum_squares(200)=2686700 [pool-1-thread-2]
+[client] sum_squares(300)=9045050 [pool-1-thread-2]
+[client] sum_squares(400)=21413400 [pool-1-thread-4]
+[client] sum_squares(500)=41791750 [pool-1-thread-1]
+[client] sum_squares(600)=72180100 [pool-1-thread-4]
+[client] sum_squares(700)=114578450 [pool-1-thread-4]
+[client] sum_squares(800)=170986800 [pool-1-thread-3]
+[client] sum_squares(900)=243405150 [pool-1-thread-2]
+[client] sum_squares(1000)=333833500 [pool-1-thread-3]
+[client] 10 запитів оброблено за 1.60 с (послідовно було б ~5.0 с)

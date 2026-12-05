@@ -1,0 +1,22 @@
+== ThreadPoolExecutor (submit + as_completed) ==
+  https://this-domain-does-not-exist-12345.invalid     ПОМИЛКА     0.07 с
+      ConnectionError: HTTPSConnectionPool(host='this-domain-does-not-exist-12345.invalid', port=443): Max retrie
+  https://www.example.com                              статус 200     0.31 с
+  https://www.python.org                               статус 200     0.54 с
+  https://www.wikipedia.org                            статус 200     0.55 с
+  https://github.com                                   статус 200     0.63 с
+  https://www.openai.com                               статус 200     0.64 с
+Загальний час (потоки): 0.65 с
+Status-code: [200, 200, 200, 200, 200, None]
+
+== Послідовне завантаження ==
+  https://www.example.com                              статус 200     0.15 с
+  https://www.python.org                               статус 200     0.38 с
+  https://www.openai.com                               статус 200     0.45 с
+  https://github.com                                   статус 200     0.56 с
+  https://www.wikipedia.org                            статус 200     0.43 с
+  https://this-domain-does-not-exist-12345.invalid     ПОМИЛКА     0.01 с
+      ConnectionError: HTTPSConnectionPool(host='this-domain-does-not-exist-12345.invalid', port=443): Max retrie
+Загальний час (послідовно): 1.99 с
+Сума часів окремих запитів: 1.98 с
+Прискорення потоками: 3.06x

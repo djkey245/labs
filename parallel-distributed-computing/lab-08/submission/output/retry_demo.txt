@@ -1,0 +1,15 @@
+=== Scenario: single client ===
+[client-main] attempt 1 failed (server-absent), retry in 200 ms
+[client-main] attempt 2 failed (server-absent), retry in 400 ms
+[client-main] attempt 3 failed (server-absent), retry in 800 ms
+[client-main] attempt 4 failed (server-absent), retry in 1600 ms
+[client-main] attempt 5 failed (server-absent), retry in 3200 ms
+[client-main] attempt 6 failed (server-absent), retry in 6400 ms
+[client-main] attempt 7 failed (server-absent), retry in 12800 ms
+Exception in thread "client-main" java.net.UnknownHostException: server-absent
+	at java.base/sun.nio.ch.NioSocketImpl.connect(Unknown Source)
+	at java.base/java.net.SocksSocketImpl.connect(Unknown Source)
+	at java.base/java.net.Socket.connect(Unknown Source)
+	at Client.connect(Client.java:19)
+	at Client.session(Client.java:36)
+	at Client.main(Client.java:53)

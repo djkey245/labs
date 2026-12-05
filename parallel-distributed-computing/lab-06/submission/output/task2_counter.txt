@@ -1,0 +1,1 @@
+Final counter value: 10000

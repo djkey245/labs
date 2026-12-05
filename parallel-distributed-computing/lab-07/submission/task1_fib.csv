@@ -1,0 +1,10 @@
+experiment,mode,workers_or_tasks,time_s,speedup
+a_list,sequential,1,1.4783,1.000
+a_list,process_pool,10,0.6230,2.373
+a_list,thread_pool,10,1.4799,0.999
+b_split,sequential,1,1.0035,1.000
+b_split,processes_2_tasks,2,0.6242,1.608
+b_split,processes_4_tasks,4,0.3884,2.584
+b_split,processes_8_tasks,8,0.2389,4.201
+b_split,processes_16_tasks,16,0.1604,6.258
+b_split,threads_4_tasks,4,1.0044,0.999

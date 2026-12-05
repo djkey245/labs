@@ -1,0 +1,16 @@
+[а] Thread 1 has acquired lock1
+[а] Thread 1 has acquired lock2
+[а] Thread 2 has acquired lock1
+[а] Thread 2 has acquired lock2
+[а] Завершено без блокування: True, час 2.01 с
+
+[б] Thread 1 has acquired lock1
+[б] Thread 2 has acquired lock2
+[б] Thread 1: тайм-аут на lock2, відкат, повтор №1
+[б] Thread 2 has acquired lock1
+[б] Thread 2 завершив роботу, повторів: 0
+[б] Thread 1 has acquired lock1
+[б] Thread 1 has acquired lock2
+[б] Thread 1 завершив роботу, повторів: 1
+[б] Завершено без блокування: True, час 2.68 с
+[б] Повторів: потік 1 = 1, потік 2 = 0

@@ -1,0 +1,8 @@
+config,median_epoch_time_s
+CPU 1 потік,0.594
+CPU 4 потоків,0.734
+CPU 8 потоків,0.921
+CPU 10 потоків,0.992
+DataLoader workers=0,0.668
+DataLoader workers=4,4.826
+MPS (GPU),1.356

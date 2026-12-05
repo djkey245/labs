@@ -1,0 +1,25 @@
+[ 0.00 с] Thread 0 has accessed the resource (активних: 1)
+[ 0.00 с] Thread 1 has accessed the resource (активних: 2)
+[ 0.00 с] Thread 2 has accessed the resource (активних: 3)
+[ 1.06 с] Thread 1 releases the resource (активних: 2)
+[ 1.06 с] Thread 3 has accessed the resource (активних: 3)
+[ 1.56 с] Thread 2 releases the resource (активних: 2)
+[ 1.57 с] Thread 4 has accessed the resource (активних: 3)
+[ 2.28 с] Thread 0 releases the resource (активних: 2)
+[ 2.28 с] Thread 5 has accessed the resource (активних: 3)
+[ 2.50 с] Thread 3 releases the resource (активних: 2)
+[ 2.50 с] Thread 6 has accessed the resource (активних: 3)
+[ 4.04 с] Thread 4 releases the resource (активних: 2)
+[ 4.04 с] Thread 7 has accessed the resource (активних: 3)
+[ 4.66 с] Thread 5 releases the resource (активних: 2)
+[ 4.67 с] Thread 8 has accessed the resource (активних: 3)
+[ 5.22 с] Thread 7 releases the resource (активних: 2)
+[ 5.22 с] Thread 9 has accessed the resource (активних: 3)
+[ 5.29 с] Thread 6 releases the resource (активних: 2)
+[ 6.28 с] Thread 9 releases the resource (активних: 1)
+[ 6.52 с] Thread 8 releases the resource (активних: 0)
+
+Максимум одночасно активних потоків: 3 (ліміт семафора 3)
+Загальний час: 6.52 с
+Перевірка max_active == 3: OK
+Графік збережено: semaphore_timeline.png

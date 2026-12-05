@@ -1,0 +1,7 @@
+[client] Підключено до rmi-server:1099, stub = jdk.proxy1.$Proxy0
+[client] add(17, 25)        = 42
+[client] multiply(123456, 789012) = 97408265472
+[client] factorial(25)      = 15511210043330985984000000
+[client] serverTime()       = 21:20:46
+[client] factorial(-1) -> віддалений виняток: RemoteException occurred in server thread; nested exception is: 
+	java.rmi.RemoteException: n має бути невід'ємним

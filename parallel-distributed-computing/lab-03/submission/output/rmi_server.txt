@@ -1,0 +1,5 @@
+[server] Calculator server is ready (java.rmi.server.hostname=rmi-server)
+[server] add(17, 25) у потоці RMI TCP Connection(2)-172.24.0.3
+[server] multiply(123456, 789012) у потоці RMI TCP Connection(2)-172.24.0.3
+[server] factorial(25) у потоці RMI TCP Connection(2)-172.24.0.3
+[server] factorial(-1) у потоці RMI TCP Connection(2)-172.24.0.3

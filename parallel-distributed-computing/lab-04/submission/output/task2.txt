@@ -1,0 +1,22 @@
+До start():  Worker-A state=NEW, isAlive=false
+Після start(): Worker-A state=RUNNABLE, isAlive=true
+Worker-A (prio=10) : 0
+Worker-B (prio=1) : 0
+Worker-C (prio=5) : 0
+Worker-A (prio=10) : 1
+Worker-C (prio=5) : 1
+Worker-B (prio=1) : 1
+Worker-B (prio=1) : 2
+Worker-C (prio=5) : 2
+Worker-A (prio=10) : 2
+Під час sleep: Worker-C state=TIMED_WAITING
+Викликаємо interrupt() для Worker-C
+Worker-C перервано під час sleep, коректне завершення
+Worker-B (prio=1) : 3
+Worker-A (prio=10) : 3
+Worker-B (prio=1) : 4
+Worker-A (prio=10) : 4
+Worker-B завершив роботу
+Worker-A завершив роботу
+Після join(): Worker-A state=TERMINATED, isAlive=false
+Після join(): Worker-C state=TERMINATED, isAlive=false

@@ -1,0 +1,11 @@
+# План ЛР3. Розподілене програмування в Java
+
+Спільні правила оформлення — `../README.md`. Звіт збирає `src/build_report.py` (хелпер `../_tools/docfmt.py`).
+
+Мова: Java 21, **тільки Docker**. Образи: `eclipse-temurin:21-jdk`, `apache/spark:3.5.3` (вже стягнуті). Файли: `rmi/`, `executor/`, `spark/`, `run_*.sh`, `output/`.
+
+1. **rmi/** — інтерфейс `Calculator extends Remote` (add, multiply, factorial(BigInteger), serverTime), `CalculatorServer` (UnicastRemoteObject, `LocateRegistry.createRegistry(1099)`, bind "Calculator"), `CalculatorClient`. Запуск двома контейнерами в одній docker-мережі (`docker network create pdc-net`): сервер з `-Djava.rmi.server.hostname=rmi-server`, клієнт підключається до `rmi-server`. Скрипт `run_rmi.sh` компілює (javac у контейнері з монтуванням папки) і запускає; вивід → `output/rmi_*.txt`.
+2. **executor/** — TCP-сервер на `ServerSocket` + `Executors.newFixedThreadPool(4)`: кожне з'єднання обробляється задачею в пулі (імітація роботи `Thread.sleep(500)` + обчислення, лог з ім'ям потоку і часом). Клієнт: сам запускає 10 паралельних запитів (свій пул) і міряє загальний час; показати, що 10 запитів × 0.5 с на 4 потоках ≈ 1.5 с, а не 5 с. Також у контейнерах в одній мережі. `run_executor.sh`.
+3. **spark/** — `SparkSum.java`: `JavaSparkContext` з `local[*]`, `parallelize` списку 1..1_000_000 (кілька partitions), `reduce` суми, + `map(x*x)` для суми квадратів, вивести кількість partitions і час. Компіляція: `javac -cp "/opt/spark/jars/*"` — у контейнері `apache/spark:3.5.3` (перевірити, чи є там javac; якщо ні — компілювати в temurin з примонтованими jars, скопійованими з образу spark через `docker create`+`docker cp` у `src/` (не в submission)). Запуск `spark-submit --master local[*]`. Вивід (відфільтрувати INFO-логи, або log4j рівень WARN) → `output/spark.txt`. Також зробити скріншот Spark UI не потрібно.
+4. **Кейс-стаді** (тільки в звіті): Netflix — мікросервіси, AWS, Eureka/Zuul, Hystrix/Chaos Monkey, Kafka, Cassandra; що вирішили, ризики. 1–1.5 сторінки.
+5. Звіт `ЛР3_Ковальчук_ПІ-23.docx`: усі 4 завдання, відповіді на запитання обговорення (по 2 у кожному завданні), висновки. У «Обладнання» вказати: Docker, eclipse-temurin 21, Spark 3.5.3.

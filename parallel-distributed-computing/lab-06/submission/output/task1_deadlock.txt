@@ -1,0 +1,11 @@
+Режим: deadlock (зворотний порядок)
+Thread 1: locked resource 1
+Thread 2: locked resource 2
+Thread 1: waiting for resource 2
+Thread 2: waiting for resource 1
+ВИЯВЛЕНО DEADLOCK, потоків: 2
+  Thread-1 стан=BLOCKED, чекає монітор: java.lang.Object@7699a589, утримує його: Thread-2
+    тримає монітор: java.lang.Object@7cca494b
+  Thread-2 стан=BLOCKED, чекає монітор: java.lang.Object@7cca494b, утримує його: Thread-1
+    тримає монітор: java.lang.Object@7699a589
+Примусове завершення JVM (System.exit).

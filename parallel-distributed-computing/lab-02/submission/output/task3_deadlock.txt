@@ -1,0 +1,8 @@
+Thread 1 has acquired lock1
+Thread 2 has acquired lock2
+Thread 2 чекає на lock1...
+Thread 1 чекає на lock2...
+DEADLOCK виявлено: обидва потоки чекають один на одного понад 3 с
+Стан: lock1.locked() = True, lock2.locked() = True
+Thread 1 alive = True, Thread 2 alive = True
+Програма примусово завершується (потоки daemon).

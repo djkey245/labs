@@ -1,0 +1,47 @@
+torch 2.10.0, os.cpu_count() = 10, MPS доступний: True
+датасет 100000x64, batch = 256, епох = 3, модель MLP 64-512-512-2
+
+1) Внутрішньоопераційний паралелізм (тензори без DataLoader)
+  [threads=1] епоха 1: loss = 0.4015, accuracy = 0.8119, час = 0.63 с
+  [threads=1] епоха 2: loss = 0.3629, accuracy = 0.8318, час = 0.59 с
+  [threads=1] епоха 3: loss = 0.3152, accuracy = 0.8582, час = 0.59 с
+  [threads=1] медіана часу епохи: 0.59 с
+  [threads=4] епоха 1: loss = 0.4015, accuracy = 0.8119, час = 0.74 с
+  [threads=4] епоха 2: loss = 0.3629, accuracy = 0.8318, час = 0.73 с
+  [threads=4] епоха 3: loss = 0.3152, accuracy = 0.8582, час = 0.70 с
+  [threads=4] медіана часу епохи: 0.73 с
+  [threads=8] епоха 1: loss = 0.4015, accuracy = 0.8119, час = 0.94 с
+  [threads=8] епоха 2: loss = 0.3629, accuracy = 0.8318, час = 0.92 с
+  [threads=8] епоха 3: loss = 0.3152, accuracy = 0.8582, час = 0.91 с
+  [threads=8] медіана часу епохи: 0.92 с
+  [threads=10] епоха 1: loss = 0.4015, accuracy = 0.8119, час = 0.99 с
+  [threads=10] епоха 2: loss = 0.3629, accuracy = 0.8318, час = 0.99 с
+  [threads=10] епоха 3: loss = 0.3152, accuracy = 0.8582, час = 0.99 с
+  [threads=10] медіана часу епохи: 0.99 с
+
+2) DataLoader (NumpyDataset), потоків torch = 1 (щоб відокремити вплив завантаження даних)
+  [num_workers=0] епоха 1: loss = 0.4022, accuracy = 0.8095, час = 0.67 с
+  [num_workers=0] епоха 2: loss = 0.3696, accuracy = 0.8272, час = 0.67 с
+  [num_workers=0] епоха 3: loss = 0.3216, accuracy = 0.8527, час = 0.65 с
+  [num_workers=0] медіана часу епохи: 0.67 с
+  [num_workers=4] епоха 1: loss = 0.4022, accuracy = 0.8095, час = 4.83 с
+  [num_workers=4] епоха 2: loss = 0.3696, accuracy = 0.8272, час = 4.76 с
+  [num_workers=4] епоха 3: loss = 0.3216, accuracy = 0.8527, час = 4.86 с
+  [num_workers=4] медіана часу епохи: 4.83 с
+
+3) MPS (GPU Apple)
+  [mps] епоха 1: loss = 0.4015, accuracy = 0.8120, час = 1.73 с
+  [mps] епоха 2: loss = 0.3724, accuracy = 0.8265, час = 1.36 с
+  [mps] епоха 3: loss = 0.3222, accuracy = 0.8535, час = 1.34 с
+  [mps] медіана часу епохи: 1.36 с
+
+Підсумок (медіана часу епохи, с):
+  CPU 1 потік                  0.59
+  CPU 4 потоків                0.73
+  CPU 8 потоків                0.92
+  CPU 10 потоків               0.99
+  DataLoader workers=0         0.67
+  DataLoader workers=4         4.83
+  MPS (GPU)                    1.36
+Прискорення 10 потоків відносно 1: 0.60x
+DataLoader workers=4 відносно 0: 0.14x

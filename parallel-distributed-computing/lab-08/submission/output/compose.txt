@@ -1,0 +1,250 @@
+ Image lab08-client Building 
+ Image lab08-server Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.13kB done
+#1 DONE 0.0s
+
+#2 [server internal] load build definition from Dockerfile
+#2 transferring dockerfile: 327B 0.0s done
+#2 DONE 0.5s
+
+#3 [client internal] load build definition from Dockerfile
+#3 transferring dockerfile: 315B 0.0s done
+#3 DONE 0.5s
+
+#4 [server internal] load metadata for docker.io/library/eclipse-temurin:21-jdk
+#4 DONE 0.2s
+
+#5 [client internal] load metadata for docker.io/library/eclipse-temurin:21-jre
+#5 DONE 0.2s
+
+#6 [client internal] load .dockerignore
+#6 ...
+
+#7 [server internal] load .dockerignore
+#7 transferring context: 2B 0.0s done
+#7 DONE 0.4s
+
+#6 [client internal] load .dockerignore
+#6 transferring context: 2B 0.0s done
+#6 DONE 0.4s
+
+#8 [client internal] load build context
+#8 DONE 0.0s
+
+#9 [server internal] load build context
+#9 DONE 0.0s
+
+#10 [server stage-1 1/3] FROM docker.io/library/eclipse-temurin:21-jre@sha256:6685f53f44eb3e4878625c6995e05384066e9d400df2eb18fcc7888740492ec7
+#10 resolve docker.io/library/eclipse-temurin:21-jre@sha256:6685f53f44eb3e4878625c6995e05384066e9d400df2eb18fcc7888740492ec7
+#10 resolve docker.io/library/eclipse-temurin:21-jre@sha256:6685f53f44eb3e4878625c6995e05384066e9d400df2eb18fcc7888740492ec7 0.2s done
+#10 resolve docker.io/library/eclipse-temurin:21-jre@sha256:6685f53f44eb3e4878625c6995e05384066e9d400df2eb18fcc7888740492ec7 0.2s done
+#10 ...
+
+#8 [client internal] load build context
+#8 transferring context: 3.63kB 0.0s done
+#8 DONE 5.1s
+
+#11 [client build 1/4] FROM docker.io/library/eclipse-temurin:21-jdk@sha256:c861c938f5ca89b5f2c22ac53d1dc270a1b029bace4fbccb6aa7966d569656d0
+#11 resolve docker.io/library/eclipse-temurin:21-jdk@sha256:c861c938f5ca89b5f2c22ac53d1dc270a1b029bace4fbccb6aa7966d569656d0 0.2s done
+#11 ...
+
+#9 [server internal] load build context
+#9 transferring context: 3.63kB 0.0s done
+#9 DONE 5.2s
+
+#10 [client stage-1 1/3] FROM docker.io/library/eclipse-temurin:21-jre@sha256:6685f53f44eb3e4878625c6995e05384066e9d400df2eb18fcc7888740492ec7
+#10 ...
+
+#11 [client build 1/4] FROM docker.io/library/eclipse-temurin:21-jdk@sha256:c861c938f5ca89b5f2c22ac53d1dc270a1b029bace4fbccb6aa7966d569656d0
+#11 DONE 6.1s
+
+#10 [client stage-1 1/3] FROM docker.io/library/eclipse-temurin:21-jre@sha256:6685f53f44eb3e4878625c6995e05384066e9d400df2eb18fcc7888740492ec7
+#10 DONE 6.2s
+
+#12 [server build 2/4] WORKDIR /src
+#12 DONE 0.2s
+
+#13 [client stage-1 2/3] WORKDIR /app
+#13 DONE 0.2s
+
+#14 [server build 3/4] COPY Server.java .
+#14 DONE 0.2s
+
+#15 [client build 3/4] COPY Client.java .
+#15 DONE 0.3s
+
+#16 [client build 4/4] RUN javac -d /out Client.java
+#16 ...
+
+#17 [server build 4/4] RUN javac -d /out Server.java
+#17 DONE 5.3s
+
+#16 [client build 4/4] RUN javac -d /out Client.java
+#16 DONE 5.5s
+
+#18 [client stage-1 3/3] COPY --from=build /out /app
+#18 DONE 2.7s
+
+#19 [server stage-1 3/3] COPY --from=build /out /app
+#19 DONE 2.8s
+
+#20 [server] exporting to image
+#20 exporting layers
+#20 exporting layers 1.1s done
+#20 exporting manifest sha256:06f76902687513e05358d3f2119ab798bd30d1b02bd3e0963e215c51505e6fbd
+#20 exporting manifest sha256:06f76902687513e05358d3f2119ab798bd30d1b02bd3e0963e215c51505e6fbd 0.2s done
+#20 exporting config sha256:2873a2788008e8b638f5fe9719d354c8ecd22b05455e5b432806f6775f95519f 0.2s done
+#20 exporting attestation manifest sha256:a6b83a9eb2c5c6eb5d426cbbe3cc85e21cc751b3160c05cb77153583efb8e9a9
+#20 exporting attestation manifest sha256:a6b83a9eb2c5c6eb5d426cbbe3cc85e21cc751b3160c05cb77153583efb8e9a9 0.3s done
+#20 exporting manifest list sha256:1504c9805660ac6559465de59cf28a45e4737d303e70dbabc7b09830929cf7dc
+#20 exporting manifest list sha256:1504c9805660ac6559465de59cf28a45e4737d303e70dbabc7b09830929cf7dc 0.2s done
+#20 naming to docker.io/library/lab08-server:latest 0.0s done
+#20 unpacking to docker.io/library/lab08-server:latest
+#20 unpacking to docker.io/library/lab08-server:latest 0.4s done
+#20 DONE 2.7s
+
+#21 [client] exporting to image
+#21 exporting layers 1.2s done
+#21 exporting manifest sha256:3809ea911fe4bba978120c4ee3fab15fe612e8d7001710d935b3c1a891e6774a 0.1s done
+#21 exporting config sha256:61ac952a1a4a767d28629df36072cc20b3b42236112d26adeb8b0bfc20ec5d9b 0.1s done
+#21 exporting attestation manifest sha256:ab45b6c2b995c00ec949949fd107881f84d26b9210b9557ac185fafab23a2cb2 0.4s done
+#21 exporting manifest list sha256:738ff6a4577d6820a17fab45e3d378b1e8fd4c91c79e7220242c9a0897bdfcaa 0.2s done
+#21 naming to docker.io/library/lab08-client:latest 0.0s done
+#21 unpacking to docker.io/library/lab08-client:latest 0.4s done
+#21 DONE 2.8s
+
+#22 [server] resolving provenance for metadata file
+#22 ...
+
+#23 [client] resolving provenance for metadata file
+#23 DONE 0.2s
+
+#22 [server] resolving provenance for metadata file
+#22 DONE 0.3s
+ Image lab08-server Built 
+ Image lab08-client Built 
+ Network lab08_lab08net Creating 
+ Network lab08_lab08net Created 
+ Container lab08-server Creating 
+ Container lab08-server Created 
+ Container lab08-client Creating 
+ Container lab08-client Created 
+Attaching to lab08-client, lab08-server
+ Container lab08-server Starting 
+ Container lab08-server Started 
+ Container lab08-client Starting 
+ Container lab08-client Started 
+lab08-client  | === Scenario: single client ===
+lab08-server  | [main] Server started on port 5000, pool size 4
+lab08-server  | [pool-1-thread-1] Connected: /172.25.0.3:42026
+lab08-client  | [client-main] connected to server:5000 (attempt 1)
+lab08-server  | [pool-1-thread-1] Received from /172.25.0.3:42026: PING
+lab08-client  | [client-main] PING -> PONG
+lab08-server  | [pool-1-thread-1] Received from /172.25.0.3:42026: TIME
+lab08-client  | [client-main] TIME -> TIME 2026-12-04T21:20:46.832660180
+lab08-server  | [pool-1-thread-1] Received from /172.25.0.3:42026: ECHO Hello, server!
+lab08-server  | [pool-1-thread-1] Received from /172.25.0.3:42026: SUM 1 2 3 4.5
+lab08-client  | [client-main] ECHO Hello, server! -> ECHO Hello, server!
+lab08-client  | [client-main] SUM 1 2 3 4.5 -> SUM 10.5
+lab08-server  | [pool-1-thread-1] Received from /172.25.0.3:42026: SUM 10 20 30
+lab08-client  | [client-main] SUM 10 20 30 -> SUM 60
+lab08-client  | [client-main] PUT city Rivne -> OK
+lab08-client  | [client-main] GET city -> VALUE Rivne
+lab08-client  | [client-main] GET missing -> NOT_FOUND
+lab08-client  | [client-main] FOO bar -> ERR unknown command: FOO
+lab08-client  | [client-main] STATS -> STATS requests=10 keys=1
+lab08-client  | [client-main] QUIT -> BYE
+lab08-server  | [pool-1-thread-1] Received from /172.25.0.3:42026: PUT city Rivne
+lab08-server  | [pool-1-thread-1] Received from /172.25.0.3:42026: GET city
+lab08-server  | [pool-1-thread-1] Received from /172.25.0.3:42026: GET missing
+lab08-server  | [pool-1-thread-1] Received from /172.25.0.3:42026: FOO bar
+lab08-server  | [pool-1-thread-1] Received from /172.25.0.3:42026: STATS
+lab08-server  | [pool-1-thread-1] Received from /172.25.0.3:42026: QUIT
+lab08-client  | === 5 parallel clients ===
+lab08-server  | [pool-1-thread-1] Disconnected: /172.25.0.3:42026
+lab08-server  | [pool-1-thread-2] Connected: /172.25.0.3:42028
+lab08-server  | [pool-1-thread-3] Connected: /172.25.0.3:42032
+lab08-server  | [pool-1-thread-4] Connected: /172.25.0.3:42048
+lab08-server  | [pool-1-thread-3] Received from /172.25.0.3:42032: PING
+lab08-server  | [pool-1-thread-1] Connected: /172.25.0.3:42054
+lab08-server  | [pool-1-thread-1] Received from /172.25.0.3:42054: PING
+lab08-server  | [pool-1-thread-2] Received from /172.25.0.3:42028: PING
+lab08-server  | [pool-1-thread-4] Received from /172.25.0.3:42048: PING
+lab08-server  | [pool-1-thread-3] Received from /172.25.0.3:42032: PUT key4 value4
+lab08-server  | [pool-1-thread-3] Received from /172.25.0.3:42032: GET key4
+lab08-server  | [pool-1-thread-1] Received from /172.25.0.3:42054: PUT key5 value5
+lab08-server  | [pool-1-thread-2] Received from /172.25.0.3:42028: PUT key1 value1
+lab08-server  | [pool-1-thread-2] Received from /172.25.0.3:42028: GET key1
+lab08-client  | [client-3] connected to server:5000 (attempt 1)
+lab08-client  | [client-2] connected to server:5000 (attempt 1)
+lab08-client  | [client-4] connected to server:5000 (attempt 1)
+lab08-client  | [client-1] connected to server:5000 (attempt 1)
+lab08-client  | [client-5] connected to server:5000 (attempt 1)
+lab08-client  | [client-4] PING -> PONG
+lab08-client  | [client-4] PUT key4 value4 -> OK
+lab08-client  | [client-5] PING -> PONG
+lab08-client  | [client-1] PING -> PONG
+lab08-client  | [client-3] PING -> PONG
+lab08-client  | [client-1] PUT key1 value1 -> OK
+lab08-client  | [client-1] GET key1 -> VALUE value1
+lab08-server  | [pool-1-thread-2] Received from /172.25.0.3:42028: SUM 1 10
+lab08-client  | [client-5] PUT key5 value5 -> OK
+lab08-client  | [client-5] GET key5 -> VALUE value5
+lab08-client  | [client-3] PUT key3 value3 -> OK
+lab08-client  | [client-1] SUM 1 10 -> SUM 11
+lab08-client  | [client-4] GET key4 -> VALUE value4
+lab08-client  | [client-3] GET key3 -> VALUE value3
+lab08-client  | [client-5] SUM 5 50 -> SUM 55
+lab08-server  | [pool-1-thread-4] Received from /172.25.0.3:42048: PUT key3 value3
+lab08-server  | [pool-1-thread-1] Received from /172.25.0.3:42054: GET key5
+lab08-server  | [pool-1-thread-1] Received from /172.25.0.3:42054: SUM 5 50
+lab08-server  | [pool-1-thread-4] Received from /172.25.0.3:42048: GET key3
+lab08-server  | [pool-1-thread-2] Received from /172.25.0.3:42028: QUIT
+lab08-server  | [pool-1-thread-2] Disconnected: /172.25.0.3:42028
+lab08-server  | [pool-1-thread-2] Connected: /172.25.0.3:42064
+lab08-server  | [pool-1-thread-2] Received from /172.25.0.3:42064: PING
+lab08-server  | [pool-1-thread-1] Received from /172.25.0.3:42054: QUIT
+lab08-server  | [pool-1-thread-1] Disconnected: /172.25.0.3:42054
+lab08-server  | [pool-1-thread-3] Received from /172.25.0.3:42032: SUM 4 40
+lab08-server  | [pool-1-thread-4] Received from /172.25.0.3:42048: SUM 3 30
+lab08-server  | [pool-1-thread-4] Received from /172.25.0.3:42048: QUIT
+lab08-server  | [pool-1-thread-4] Disconnected: /172.25.0.3:42048
+lab08-server  | [pool-1-thread-3] Received from /172.25.0.3:42032: QUIT
+lab08-server  | [pool-1-thread-3] Disconnected: /172.25.0.3:42032
+lab08-server  | [pool-1-thread-2] Received from /172.25.0.3:42064: PUT key2 value2
+lab08-server  | [pool-1-thread-2] Received from /172.25.0.3:42064: GET key2
+lab08-server  | [pool-1-thread-2] Received from /172.25.0.3:42064: SUM 2 20
+lab08-server  | [pool-1-thread-2] Received from /172.25.0.3:42064: QUIT
+lab08-server  | [pool-1-thread-2] Disconnected: /172.25.0.3:42064
+lab08-server  | [pool-1-thread-1] Connected: /172.25.0.3:42066
+lab08-client  | [client-5] QUIT -> BYE
+lab08-client  | [client-3] SUM 3 30 -> SUM 33
+lab08-client  | [client-3] QUIT -> BYE
+lab08-client  | [client-4] SUM 4 40 -> SUM 44
+lab08-client  | [client-4] QUIT -> BYE
+lab08-client  | [client-2] PING -> PONG
+lab08-client  | [client-2] PUT key2 value2 -> OK
+lab08-client  | [client-2] GET key2 -> VALUE value2
+lab08-client  | [client-2] SUM 2 20 -> SUM 22
+lab08-client  | [client-2] QUIT -> BYE
+lab08-client  | [client-1] QUIT -> BYE
+lab08-client  | === Final check: shared state across clients ===
+lab08-client  | [client-main] connected to server:5000 (attempt 1)
+lab08-server  | [pool-1-thread-1] Received from /172.25.0.3:42066: GET key1
+lab08-server  | [pool-1-thread-1] Received from /172.25.0.3:42066: GET key5
+lab08-server  | [pool-1-thread-1] Received from /172.25.0.3:42066: STATS
+lab08-server  | [pool-1-thread-1] Received from /172.25.0.3:42066: QUIT
+lab08-server  | [pool-1-thread-1] Disconnected: /172.25.0.3:42066
+lab08-client  | [client-main] GET key1 -> VALUE value1
+lab08-client  | [client-main] GET key5 -> VALUE value5
+lab08-client  | [client-main] STATS -> STATS requests=39 keys=6
+lab08-client  | [client-main] QUIT -> BYE
+lab08-client  | Client finished
+[Klab08-client exited with code 0
+ Compose Stopping Aborting on container exit...
+ Container lab08-client Stopping 
+ Container lab08-client Stopped 
+ Container lab08-server Stopping 
+ Container lab08-server Stopped 
+[Klab08-server exited with code 143

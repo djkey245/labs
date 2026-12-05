@@ -1,0 +1,4 @@
+eclipse-temurin:21-jdk                                   c861c938f5ca        752MB          227MB        
+eclipse-temurin:21-jre                                   6685f53f44eb        481MB          119MB        
+lab08-client:latest                                      738ff6a4577d        476MB          114MB   U    
+lab08-server:latest                                      1504c9805660        476MB          114MB   U    

@@ -1,0 +1,5 @@
+variant,avg_ms,min_ms,max_ms,invariant_ok_runs,runs
+без синхронізації,38.4,27.1,49.0,0,5
+synchronized,85.5,80.2,92.7,5,5
+ReentrantLock,51.1,49.2,55.5,5,5
+ReentrantLock(fair=true),8990.2,8717.3,9338.2,5,5

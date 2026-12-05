@@ -1,0 +1,38 @@
+availableProcessors = 5; рівні потоків: [1, 2, 4, 5, 8]
+sum n=1000000 seq 0.95 мс
+sum n=1000000 FJ p=1 1.11 мс  S=0.85
+sum n=1000000 FJ p=2 0.91 мс  S=1.05
+sum n=1000000 FJ p=4 0.87 мс  S=1.10
+sum n=1000000 FJ p=5 0.81 мс  S=1.16
+sum n=1000000 FJ p=8 1.00 мс  S=0.95
+sum n=10000000 seq 7.77 мс
+sum n=10000000 FJ p=1 7.88 мс  S=0.99
+sum n=10000000 FJ p=2 3.97 мс  S=1.96
+sum n=10000000 FJ p=4 2.17 мс  S=3.59
+sum n=10000000 FJ p=5 1.80 мс  S=4.33
+sum n=10000000 FJ p=8 1.80 мс  S=4.31
+sum n=50000000 seq 38.85 мс
+sum n=50000000 FJ p=1 38.65 мс  S=1.01
+sum n=50000000 FJ p=2 19.65 мс  S=1.98
+sum n=50000000 FJ p=4 9.95 мс  S=3.90
+sum n=50000000 FJ p=5 8.56 мс  S=4.54
+sum n=50000000 FJ p=8 8.74 мс  S=4.44
+sort n=100000 seq_opt 6.69 мс, Arrays.sort 5.61 мс
+sort n=100000 p=1 FJ-opt 6.62 мс (S=1.01), parallelSort 5.78 мс (S=1.16)
+sort n=100000 p=2 FJ-opt 3.68 мс (S=1.82), parallelSort 3.17 мс (S=2.11)
+sort n=100000 p=4 FJ-opt 2.32 мс (S=2.88), parallelSort 2.05 мс (S=3.26)
+sort n=100000 p=5 FJ-opt 2.16 мс (S=3.10), parallelSort 1.84 мс (S=3.63)
+sort n=100000 p=8 FJ-opt 2.13 мс (S=3.14), parallelSort 1.90 мс (S=3.52)
+sort n=1000000 seq_opt 77.72 мс, Arrays.sort 71.25 мс
+sort n=1000000 p=1 FJ-opt 78.00 мс (S=1.00), parallelSort 69.62 мс (S=1.12)
+sort n=1000000 p=2 FJ-opt 40.49 мс (S=1.92), parallelSort 35.60 мс (S=2.18)
+sort n=1000000 p=4 FJ-opt 22.50 мс (S=3.45), parallelSort 20.49 мс (S=3.79)
+sort n=1000000 p=5 FJ-opt 20.86 мс (S=3.73), parallelSort 18.45 мс (S=4.21)
+sort n=1000000 p=8 FJ-opt 19.92 мс (S=3.90), parallelSort 18.53 мс (S=4.19)
+sort n=10000000 seq_opt 913.59 мс, Arrays.sort 801.22 мс
+sort n=10000000 p=1 FJ-opt 900.94 мс (S=1.01), parallelSort 802.36 мс (S=1.14)
+sort n=10000000 p=2 FJ-opt 476.90 мс (S=1.92), parallelSort 421.57 мс (S=2.17)
+sort n=10000000 p=4 FJ-opt 266.03 мс (S=3.43), parallelSort 237.34 мс (S=3.85)
+sort n=10000000 p=5 FJ-opt 232.94 мс (S=3.92), parallelSort 199.54 мс (S=4.58)
+sort n=10000000 p=8 FJ-opt 230.53 мс (S=3.96), parallelSort 202.93 мс (S=4.50)
+results.csv записано
