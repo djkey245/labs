@@ -112,3 +112,7 @@ parallel-distributed-computing/.venv/
 parallel-distributed-computing/materials/
 parallel-distributed-computing/lab-03/src/spark-jars/
 parallel-distributed-computing/**/__pycache__/
+
+# --- it-project-management ---
+it-project-management/.venv/
+it-project-management/**/__pycache__/
