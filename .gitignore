@@ -116,3 +116,8 @@ parallel-distributed-computing/**/__pycache__/
 # --- it-project-management ---
 it-project-management/.venv/
 it-project-management/**/__pycache__/
+
+# --- software-quality-testing ---
+software-quality-testing/.venv/
+software-quality-testing/materials/
+software-quality-testing/**/__pycache__/

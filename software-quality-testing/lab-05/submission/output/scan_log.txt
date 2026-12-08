@@ -1,0 +1,92 @@
+##### Перший прохід src/scan.py (виявлення), 2026-12-08 16:25-16:40; повні виводи по сайтах, що дали знахідки
+
+=== https://cbsbook.com.ua/  [2026-12-08 16:37:17]
+home status 200 final https://cbsbook.com.ua/ title: 'Централізована бібліотечна система'
+internal links: 49
+broken images: [] ...
+http:// refs on https page: ['http://pravo.minjust.gov.ua', 'http://www.libraryforum.info/', 'http://87.244.177.76/', 'http://stroimweb.com']
+console: [('pageerror', '$(...).live is not a function', 'https://cbsbook.com.ua/'), ('error', 'Failed to load resource: the server responded with a status of 404 (Not Found)', 'https://cbsbook.com.ua/')]
+failed/4xx resources: [('https://cbsbook.com.ua/templates/Default/images/fbutton.png', 'HTTP 404')]
+mobile scrollWidth/innerWidth: [981, 981]
+non-200 links:
+    ('https://cbsbook.com.ua/platni-poslugi.html', 'Послуги', 404)
+    ('https://cbsbook.com.ua/klub-poetichnogo-slova/591-klub-poetichnogo-slova-cvt-kalini.html', 'Клуб поетичного слова «Цвіт калини»', 404)
+requests used: 40
+
+=== https://www.libr.dp.ua/  [2026-12-08 16:35:08]
+home status 200 final https://www.libr.dp.ua/ title: 'Дніпропетровська обласна універсальна наукова бібліотека| 190 років'
+internal links: 134
+broken images: [] ...
+http:// refs on https page: ['http://www.old.libr.dp.ua/cgi-bin/irbis64r_01/cgiirbis_64.exe?C21COM=F&I21DBN=BOOKN&P21DBN=BOOKN#', 'http://old.libr.dp.ua', 'http://elib.nlu.org.ua/', 'http://libr-universalka.blogspot.com/']
+console: [('pageerror', "Cannot read properties of null (reading 'getElementsByClassName')", 'https://www.libr.dp.ua/'), ('pageerror', "Failed to execute 'requestAnimationFrame' on 'Window': 1 argument required, but only 0 present.", 'https://www.libr.dp.ua/')]
+failed/4xx resources: []
+mobile scrollWidth/innerWidth: [375, 375]
+non-200 links:
+    ('https://www.libr.dp.ua/about.html', 'ПОСЛУГИ', 404)
+requests used: 40
+
+=== https://polonne-crb.at.ua/  [2026-12-08 16:31:53]
+home status 200 final https://polonne-crb.at.ua/ title: 'Центральна бібліотека Полонської ОТГ - ГОЛОВНА СТОРІНКА'
+internal links: 166
+broken images: ['https://www.artbanner.com.ua/bannermake/banners16/1248461884972416.jpg'] ...
+http:// refs on https page: ['http://polonne-crb.at.ua/index/karta_sajtu/0-181', 'http://polonne-crb.at.ua/index/anketuvannja_z_metoju_viznachennja_informacijnikh_zapitiv_kerivnikiv_organiv_miscevogo_samovrjaduvannja/0-250', 'http://polonne-crb.at.ua/index/berezen/0-177', 'http://polonne-crb.at.ua/index/kviten/0-180', 'http://polonne-crb.at.ua/index/traven/0-188', 'http://polonne-crb.at.ua/index/cherven/0-195', 'http://polonne-crb.at.ua/index/lipen/0-199', 'http://polonne-crb.at.ua/index/serpen/0-204', 'http://polonne-crb.at.ua/index/veresen/0-218', 'http://polonne-crb.at.ua/index/zhovten/0-23
+console: [('warning', "Mixed Content: The page at 'https://polonne-crb.at.ua/' was loaded over HTTPS, but requested an insecure element 'http://polonne-crb.at.ua/crb/logo/logo.gif'. This request was automatically upgraded to HTTPS, For more information see https://blog.chromium.org/2019/10/no-more-mixed-messages-about-https.html", 'https://polonne-crb.at.ua/'), ('warning', "Mixed Content: The page at 'https://polonne-crb.at.ua/' was loaded over HTTPS, but requested an insecure element 'http://polonne-crb.at.ua/crb/header/banner-na-sajt.gif'. This request was automatically upgraded to HTTPS, Fo
+failed/4xx resources: [('https://www.artbanner.com.ua/uk/bannermake/banners16/1248461884972416.jpg', 'net::ERR_BLOCKED_BY_ORB')]
+mobile scrollWidth/innerWidth: [375, 375]
+non-200 links:
+requests used: 40
+
+=== https://lib.zt.ua/  [2026-12-08 16:36:33]
+home status 200 final https://lib.zt.ua/ title: 'Анонси | ЖОУНБ ім. О. Ольжича'
+internal links: 49
+broken images: [] ...
+http:// refs on https page: ['http://www.facebook.com/lib.zt.ua', 'http://www.youtube.com/channel/UCTEz_8oFXInBPST-E9gtaTw?feature=em-upload_owner']
+console: []
+failed/4xx resources: []
+mobile scrollWidth/innerWidth: [1205, 1205]
+non-200 links:
+requests used: 40
+
+=== https://cgntb.dp.ua/  [2026-12-08 16:39:46]
+home status 200 final https://cgntb.dp.ua/ title: 'Головна - Центральна державна науково-технічна бібліотека гірничо-металургійного комплексу України'
+internal links: 54
+broken images: ['', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '',  ...
+http:// refs on https page: []
+console: [('error', "Mixed Content: The page at 'https://cgntb.dp.ua/' was loaded over HTTPS, but requested an insecure font 'http://cgntb.dp.ua/wp-content/uploads/elementor/google-fonts/fonts/roboto-aa47213c.woff2'. This request has been blocked; the content must be served over HTTPS.", 'https://cgntb.dp.ua/'), ('error', "Mixed Content: The page at 'https://cgntb.dp.ua/' was loaded over HTTPS, but requested an insecure font 'http://cgntb.dp.ua/wp-content/uploads/elementor/google-fonts/fonts/roboto-60dc2a88.woff2'. This request has been blocked; the content must be served over HTTPS.", 'https:
+failed/4xx resources: [('http://cgntb.dp.ua/wp-content/uploads/elementor/google-fonts/fonts/roboto-aa47213c.woff2', 'mixed-content'), ('http://cgntb.dp.ua/wp-content/uploads/elementor/google-fonts/fonts/roboto-60dc2a88.woff2', 'mixed-content'), ('http://cgntb.dp.ua/wp-content/uploads/elementor/google-fonts/fonts/roboto-88769a1e.woff2', 'mixed-content'), ('http://cgntb.dp.ua/wp-content/uploads/elementor/google-fonts/fonts/roboto-0585f5a7.woff2', 'mixed-content'), ('http://cgntb.dp.ua/wp-content/uploads/elementor/google-fonts/fonts/roboto-244686ad.woff2', 'mixed-content'), ('http://cgntb.dp.ua/w
+mobile scrollWidth/innerWidth: [375, 375]
+non-200 links:
+requests used: 40
+
+##### Повторна перевірка, початок 2026-12-08 16:47:15
+
+=== [1] https://cbsbook.com.ua/  -> меню «Послуги»
+2026-12-08 16:47:19 GET / -> 200
+menu link text='Послуги' href=https://cbsbook.com.ua/platni-poslugi.html
+2026-12-08 16:47:21 GET https://cbsbook.com.ua/platni-poslugi.html -> HTTP 404; title='Централізована бібліотечна система'
+
+=== [2] https://www.libr.dp.ua/  -> помилки JS у консолі
+2026-12-08 16:47:28 GET / -> 200
+pageerror: Cannot read properties of null (reading 'getElementsByClassName')
+   stack: TypeError: Cannot read properties of null (reading 'getElementsByClassName') |     at window.particlesJS (https://www.libr.dp.ua/js/particles.min.js:9:22398) |     at https://www.libr.dp.ua/js/papp.js:14:1
+pageerror: Failed to execute 'requestAnimationFrame' on 'Window': 1 argument required, but only 0 present.
+   stack: TypeError: Failed to execute 'requestAnimationFrame' on 'Window': 1 argument required, but only 0 present. |     at https://www.libr.dp.ua/:1237:4
+
+=== [3] https://polonne-crb.at.ua/  -> банер artbanner.com.ua
+2026-12-08 16:47:34 GET / -> 200
+зображення з naturalWidth=0: [['http://www.artbanner.com.ua/bannermake/banners16/1248461884972416.jpg', 0, 240, 60]]
+2026-12-08 16:47:36 GET http://www.artbanner.com.ua/bannermake/banners16/1248461884972416.jpg -> HTTP 404, Content-Type: text/html; charset=UTF-8
+
+=== [4] https://lib.zt.ua/  -> ширина 375 px
+2026-12-08 16:47:41 GET / -> 200; {'sw': 1195, 'iw': 375, 'vp': None, 'pw': 960}
+
+=== [5] https://cgntb.dp.ua/  -> mixed content (шрифти)
+2026-12-08 16:47:48 GET / -> 200; final URL https://cgntb.dp.ua/
+унікальних повідомлень Mixed Content у консолі: 25; перше:
+console error: Mixed Content: The page at 'https://cgntb.dp.ua/' was loaded over HTTPS, but requested an insecure font 'http://cgntb.dp.ua/wp-content/uploads/elementor/google-fonts/fonts/roboto-aa47213c.woff2'. This request has been blocked; the content must be served over HTTPS.
+унікальних заблокованих http:// ресурсів: 25; перші 3:
+  blocked: http://cgntb.dp.ua/wp-content/uploads/elementor/google-fonts/fonts/roboto-0585f5a7.woff2
+  blocked: http://cgntb.dp.ua/wp-content/uploads/elementor/google-fonts/fonts/roboto-1dba1bc2.woff2
+  blocked: http://cgntb.dp.ua/wp-content/uploads/elementor/google-fonts/fonts/roboto-20c48c4e.woff2
+
+##### Кінець 2026-12-08 16:47:48

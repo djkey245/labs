@@ -1,0 +1,32 @@
+{
+ "fig1_notebooklm": {
+  "url": "https://notebooklm.google/",
+  "final": "https://notebook.google/",
+  "status": 200,
+  "title": "Gemini Notebook | AI Research Tool & Thinking Partner"
+ },
+ "fig2_khanmigo": {
+  "url": "https://www.khanmigo.ai/",
+  "final": "https://www.khanmigo.ai/",
+  "status": 200,
+  "title": "Meet Khanmigo: Khan Academy's AI-powered teaching assistant & tutor"
+ },
+ "fig3_quizlet": {
+  "url": "https://quizlet.com/",
+  "final": "https://quizlet.com/",
+  "status": 403,
+  "title": "Just a moment..."
+ },
+ "fig4_anki": {
+  "url": "https://apps.ankiweb.net/",
+  "final": "https://apps.ankiweb.net/",
+  "status": 200,
+  "title": "Anki - powerful, intelligent flashcards"
+ },
+ "fig5_prometheus": {
+  "url": "https://prometheus.org.ua/",
+  "final": "https://prometheus.org.ua/",
+  "status": 200,
+  "title": "Prometheus – Найбільша платформа онлайн-курсів в Україні"
+ }
+}

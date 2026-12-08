@@ -1,0 +1,222 @@
+
+   WARN  Tests\Unit\KnowledgeClientTest
+  ! it надсилає Bearer-токен сервісу → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.08s  
+  ! it є singleton у контейнері → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it перетворює помилку Python на KnowledgeException (run_not_ready стає not_ready) → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it 401/403 від Python стає knowledge_auth_failed 502, а не 401 with (401) → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it 401/403 від Python стає knowledge_auth_failed 502, а не 401 with (403) → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it мережева помилка стає knowledge_unavailable 503 → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it відповідь без форми помилки стає knowledge_error зі статусом Python → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it createRun шле multipart з файлом-потоком, назвою й профілем → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it методи шлють правильний HTTP-метод на правильний маршрут with dataset "retry" → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it методи шлють правильний HTTP-метод на правильний маршрут with dataset "graph" → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it методи шлють правильний HTTP-метод на правильний маршрут with dataset "report" → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it методи шлють правильний HTTP-метод на правильний маршрут with dataset "skills" → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it методи шлють правильний HTTP-метод на правильний маршрут with dataset "sphere" → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it методи шлють правильний HTTP-метод на правильний маршрут with dataset "targets" → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it методи шлють правильний HTTP-метод на правильний маршрут with dataset "quizBatch" → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it методи шлють правильний HTTP-метод на правильний маршрут with dataset "roadmap" → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it методи шлють правильний HTTP-метод на правильний маршрут with dataset "editsPreview" → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it LLM-виклики йдуть з llm_timeout, решта — зі звичайним with dataset "targets" → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it LLM-виклики йдуть з llm_timeout, решта — зі звичайним with dataset "quizBatch" → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it LLM-виклики йдуть з llm_timeout, решта — зі звичайним with dataset "roadmap" → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it LLM-виклики йдуть з llm_timeout, решта — зі звичайним with dataset "editsPreview" → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it LLM-виклики йдуть з llm_timeout, решта — зі звичайним with dataset "getRun" → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it LLM-виклики йдуть з llm_timeout, решта — зі звичайним with dataset "retry" → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+
+   WARN  Tests\Feature\AuthTest
+  ! it code_returns_202_for_unknown_email → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.20s  
+  ! it відхиляє невалідний email → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it зберігає лише хеш коду → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it second_code_within_minute_is_429 → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it sixth_code_in_hour_is_429 → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it ліміт 20 на годину з одного IP → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.02s  
+  ! it verify_creates_user_and_returns_token_with_device_name → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it verify_without_device_name_starts_session → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it використаний код вдруге не приймається → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it wrong_code_returns_invalid_code → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it wrong_code_five_times_burns_code → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it expired_code_rejected → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it verify без запиту коду дає code_expired → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it new_code_invalidates_previous → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it verify_throttled_per_email_after_ten_attempts → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.02s  
+  ! it throttled_verify_does_not_touch_code_row → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it verify_throttled_per_ip_after_thirty_attempts → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.02s  
+  ! it лічильник збільшується до перевірки (hit-first) → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it logout_revokes_token → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it me без автентифікації дає 401 → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it code_not_in_logs → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it лист українською з кодом у темі й тілі → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it verify_without_device_name_and_session_does_not_consume_code → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+
+   WARN  Tests\Feature\BookDataTest
+  ! it graph_not_ready_409_without_python_call → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.04s  
+  ! it graph_cached_second_call_no_http → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it report_and_skills_are_proxied_and_cached → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it sphere_cached_one_hour → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it foreign_project_404 → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it python_run_not_ready_maps_to_not_ready → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it other_python_errors_pass_through → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it report_restores_empty_unit_types_as_object → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it pages_text_proxied_with_range → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it pages_pdf_streams_bytes → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it pages_validate_range_and_map_python_errors → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+
+   WARN  Tests\Feature\ChannelAuthTest
+  ! it channel_auth_owner_ok_other_403 → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it channel_auth_denies_deleted_project → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it channel_auth_denies_malformed_id → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it channel_auth_requires_authentication → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+
+   WARN  Tests\Feature\ContractTest
+  ! it контракт у docs/api збігається зі свіжим експортом Scramble → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.42s  
+  // Оновити (на БД з міграціями): DB_DATABASE=al_test php artisan scramble:export --path=../../docs/api/app-v1.openapi.json
+  ! it контракт містить маршрути /api/v1 → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.34s  
+
+   WARN  Tests\Feature\EditTest
+  ! it edit_preview_ops_creates_preview → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it edit_preview_clarify_and_rejected_pass_through → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it edit_preview_requires_plan → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it edit_apply_sets_overrides_and_targets → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it edit_apply_expired_404 → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it edit_apply_foreign_preview_404 → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it edit_apply_stale_409_and_deletes_preview → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+
+   WARN  Tests\Feature\ErrorFormatTest
+  ! it невідомий маршрут повертає 404 not_found → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it помилка валідації повертає 422 validation_error з полями у details → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it неавтентифікований запит повертає 401 unauthorized → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it KnowledgeException віддає свій код і статус → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it непередбачена помилка — 500 server_error без трасування → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it ApiError::response збирає єдину форму → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it HttpException виводить код зі статусу with (401, 'unauthorized') → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it HttpException виводить код зі статусу with (403, 'forbidden') → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it HttpException виводить код зі статусу with (409, 'conflict') → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it HttpException виводить код зі статусу with (422, 'validation_error') → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it HttpException виводить код зі статусу with (418, 'http_error') → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+
+   WARN  Tests\Feature\HealthTest
+  ! it повертає app, db і knowledge=true, коли все працює → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it knowledge=false, коли Python недоступний → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it knowledge=false, коли Python відповів помилкою → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+
+   WARN  Tests\Feature\KnowledgeWebhookTest
+  ! it valid_signature_updates_progress_and_broadcasts → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it bad_signature_401 → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it old_timestamp_401 → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it missing_headers_401 → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it non_integer_timestamp_401 → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it unknown_run_204 → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it malformed_run_id_204 → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it stale_seq_ignored_and_not_broadcast → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it concurrent_same_seq_applies_once → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it done_clears_book_cache → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it running_keeps_cache → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+
+   WARN  Tests\Feature\KnownTest
+  ! it known_true_adds_known_false_removes_only_from_known → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it known_false_removes_from_known_keeps_unknown → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it known_validates_input → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it known_book_not_ready_409 → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it known_lowercases_sphere_ids_before_storing → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+
+   WARN  Tests\Feature\PlanTest
+  ! it plan_put_goal_calls_targets_once → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it plan_put_goal_change_resets_roadmap → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it plan_put_same_goal_retries_targets_when_unclear → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it plan_get_creates_default_and_hides_correct_index → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it plan_foreign_project_404 → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it goal_unclear_after_quiz_keeps_answers → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it plan_put_self_level_and_known_sections_reach_roadmap_body → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it plan_put_self_level_validates → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it chapters_proxy_while_processing → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+
+   WARN  Tests\Feature\ProjectTest
+  ! it upload_creates_project_and_book → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it upload_title_from_file_name_without_underscores → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it upload_uses_explicit_title → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it upload_does_not_store_file → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it python_book_too_large_maps_to_422_and_no_project → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it payload_too_large_maps_to_book_too_large → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it other_python_codes_map_to_422 with ('scan_not_supported') → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it other_python_codes_map_to_422 with ('unsupported_format') → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it other_python_codes_map_to_422 with ('cost_over_limit') → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it epub_accepted_txt_rejected → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it upload_rejects_bad_profile → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it index_lists_only_own_projects → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it foreign_project_is_404 → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it show_catches_up_when_progress_stale → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it show_does_not_catch_up_when_fresh → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it catch_up_ignores_older_seq → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it retry_applies_progress → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it retry_not_retryable_is_409 → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it reprocess_is_409_reupload_required → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.03s  
+  ! it patch_renames_project → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it soft_deleted_is_404 → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it non_uuid_project_id_is_404 → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it empty_python_objects_serialize_as_json_objects → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it show_returns_stored_progress_when_catch_up_python_down → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it catch_up_same_seq_bumps_progress_at_and_does_not_repoll → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it project_resource_has_updated_at_and_plan_slice → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it index_loads_plan_without_n_plus_one → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+
+   WARN  Tests\Feature\QuizTest
+  ! it goal_during_processing_dispatches_batch_without_targets → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.02s  
+  ! it job_appends_questions_and_broadcasts → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it job_second_batch_sends_history_and_drops_repeated_anchors → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it job_accepts_repeat_of_answered_section → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it job_size_limited_by_budget_room → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it job_dupes_of_open_questions_do_not_finish_quiz → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it job_empty_batch_without_open_questions_finishes_quiz → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it processing_dupe_batch_keeps_quiz_open_and_caps_by_room → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it done_book_job_closes_generating_quiz_without_calling_python → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it job_many_not_ready_releases_do_not_fail_quiz → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.04s  
+  ! it job_not_ready_releases → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it job_unavailable_finishes_quiz → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it job_failed_run_sets_failed → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it job_other_error_sets_failed → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it job_drops_batch_when_goal_changed_during_call → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it job_keeps_answer_made_during_call → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it public_view_hides_correct_index_and_anchor → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it quiz_works_for_owner_only_while_book_is_processing → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.02s  
+  ! it answer_grades_and_prefetches_when_ahead_runs_low → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it answer_same_item_twice_409 → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it answer_stale_item_409 → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it goal_change_keeps_answered_drops_unanswered → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it goal_change_on_done_book_finishes_quiz_without_new_batch → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it more_on_failed_run_409_and_answers_kept → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it more_on_failed_batch_with_live_run_retries_generation → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it show_idle_with_goal_orders_generation → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it show_idle_on_done_book_finishes_without_generation → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it show_idle_without_goal_or_finished_does_nothing → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it budget_reached_no_prefetch_until_more → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.02s  
+  ! it finish_marks_finished → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.02s  
+  ! it done_book_stops_prefetch_at_required_questions → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it processing_book_prefetches_extra_questions_up_to_budget → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it done_book_does_not_generate_more_questions_and_finishes_on_last → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it job_stores_required_from_first_batch → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+
+   WARN  Tests\Feature\RoadmapTest
+  ! it roadmap_without_goal_409_plan_required → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.02s  
+  ! it roadmap_goal_unclear_409 → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it roadmap_not_ready_409 → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it roadmap_cached_by_hash → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.02s  
+  ! it roadmap_refetches_when_tempo_changes → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it roadmap_hash_includes_run_id_but_body_does_not → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it python_run_not_ready_maps_to_not_ready_on_roadmap → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it roadmap_409_quiz_active_until_finished → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it roadmap_resolves_stale_targets_once → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it roadmap_stale_targets_unclear_goal_409_and_no_roadmap_call → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it roadmap_body_contains_quiz_answers → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it roadmap_hash_changes_with_new_answer → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+
+   WARN  Tests\Feature\TopicCheckTest
+  ! it start_returns_questions_without_answers → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it answers_grade_and_give_verdict_at_the_end → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it answer_twice_or_foreign_check_fails → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it start_requires_ready_book → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+  ! it verdict_thresholds → file_get_contents(/Users/mac/Projects/adaptive-learning/apps/api/.env): Failed to open stream: No such file or directory 0.01s  
+
+  Tests:    187 warnings (769 assertions)
+  Duration: 3.01s
+

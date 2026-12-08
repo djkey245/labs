@@ -1,0 +1,311 @@
+
+ RUN  v5.1.2 /Users/mac/Projects/adaptive-learning/apps/web
+
+ ✓ src/api/client.spec.ts > request > fetches csrf cookie once before first mutation 58ms
+ ✓ src/api/client.spec.ts > request > does not fetch csrf cookie for GET 1ms
+ ✓ src/api/client.spec.ts > request > retries once on 419 after refreshing csrf 1ms
+ ✓ src/api/client.spec.ts > request > gives up after the second 419 2ms
+ ✓ src/api/client.spec.ts > request > throws ApiError with code/message/details from body 1ms
+ ✓ src/api/client.spec.ts > request > throws http_error with generic message for non-JSON body 1ms
+ ✓ src/api/client.spec.ts > request > calls onUnauthorized on 401 but not on 502 knowledge_auth_failed 5ms
+ ✓ src/api/client.spec.ts > request > calls onServiceUnavailable on 503 knowledge_unavailable only 1ms
+ ✓ src/api/client.spec.ts > request > returns undefined on 204 1ms
+ ✓ src/api/client.spec.ts > request > sends X-XSRF-TOKEN decoded from cookie 1ms
+ ✓ src/lib/boardLayout.spec.ts > sections > групує сфери за предком першого рівня й сортує за book_order 2ms
+ ✓ src/lib/boardLayout.spec.ts > sections > реальний граф: корінь level 0, розділи — level 1, підрозділи глибше 0ms
+ ✓ src/lib/boardLayout.spec.ts > sections > без вузлів level 1 розділ — мінімальний level (пласке дерево) 0ms
+ ✓ src/lib/boardLayout.spec.ts > sections > сфера без doc_node_id чи з невідомим вузлом іде в «Інше» в кінці 0ms
+ ✓ src/lib/boardLayout.spec.ts > sections > порожні розділи не повертаються; без дерева все — «Інше» 0ms
+ ✓ src/lib/boardLayout.spec.ts > sections > цикл у parent_id не зависає 0ms
+ ✓ src/lib/boardLayout.spec.ts > edgesFor > з вимкненими шарами й без фокуса — порожньо 0ms
+ ✓ src/lib/boardLayout.spec.ts > edgesFor > повертає ребра лише ввімкнених шарів; асоціації — з graph.associations 0ms
+ ✓ src/lib/boardLayout.spec.ts > edgesFor > з focus — лише інцидентні, незалежно від шарів 0ms
+ ✓ src/lib/boardLayout.spec.ts > edgesFor > невідомі типи ребер ігноруються 0ms
+ ✓ src/lib/boardLayout.spec.ts > layoutBoard > геометрія пілюль: довгі назви — одна колонка 400, короткі — дві по 196 0ms
+ ✓ src/lib/boardLayout.spec.ts > layoutBoard > кількість колонок за шириною: 2…4 0ms
+ ✓ src/lib/boardLayout.spec.ts > layoutBoard > розкладає розділи в найнижчу колонку, позиції детерміновані 2ms
+ ✓ src/lib/boardLayout.spec.ts > layoutBoard > порожній вхід — нульовий розмір 0ms
+ ✓ src/lib/boardLayout.spec.ts > геометрія ребер > clipToCard: точка на межі картки в напрямку цілі 1ms
+ ✓ src/lib/boardLayout.spec.ts > геометрія ребер > edgePath: квадратична крива між межами карток 0ms
+ ✓ src/lib/boardLayout.spec.ts > ребра між тією самою парою й сусідніми картками > edgeLanes: кожне ребро пари (у будь-якому напрямку) має свою доріжку 0ms
+ ✓ src/lib/boardLayout.spec.ts > ребра між тією самою парою й сусідніми картками > зустрічні й співнапрямлені ребра різних доріжок розходяться разом зі стрілками 1ms
+ ✓ src/lib/boardLayout.spec.ts > ребра між тією самою парою й сусідніми картками > сусіди в колонці: петля збоку, кінцевий відрізок довгий, стрілку видно 0ms
+ ✓ src/lib/boardLayout.spec.ts > ребра між тією самою парою й сусідніми картками > сусіди в рядку: петля згори, третя доріжка ширша зі зсунутими кінцями 0ms
+ ✓ src/lib/boardLayout.spec.ts > перетворення вигляду > fitTransform вписує ширину й не збільшує понад 1 0ms
+ ✓ src/lib/boardLayout.spec.ts > перетворення вигляду > zoomAround тримає точку під курсором і обмежує масштаб 0.25–2 0ms
+ ✓ src/lib/boardLayout.spec.ts > перетворення вигляду > zoomToRect центрує прямокутник 0ms
+ ✓ src/progress/progress.spec.ts > applyProgress > ignores stale and duplicate seq 1ms
+ ✓ src/progress/progress.spec.ts > stepLines > marks earlier lines done and current active 1ms
+ ✓ src/progress/progress.spec.ts > stepLines > marks everything done only at status done 0ms
+ ✓ src/progress/progress.spec.ts > stepLines > tolerates counts null and missing stage 0ms
+ ✓ src/progress/progress.spec.ts > stepLines > falls back to stage for unknown steps and empty active 0ms
+ ✓ src/progress/progress.spec.ts > etaText > counts down observed seconds_left from event time 1ms
+ ✓ src/progress/progress.spec.ts > etaText > formats hours 0ms
+ ✓ src/progress/progress.spec.ts > etaText > pending shows start countdown 0ms
+ ✓ src/progress/progress.spec.ts > etaText > batch basis counts down with a waiting label 1ms
+ ✓ src/progress/progress.spec.ts > etaText > batch_unknown shows waiting time from batch.since 0ms
+ ✓ src/progress/progress.spec.ts > etaText > is empty for null eta 0ms
+ ✓ src/progress/progress.spec.ts > etaText: завжди час, поки обробка триває > без eta показує «минуло» від startedAt 0ms
+ ✓ src/progress/progress.spec.ts > etaText: завжди час, поки обробка триває > без eta й без startedAt лишається порожнім 0ms
+ ✓ src/progress/progress.spec.ts > etaText: завжди час, поки обробка триває > pending без starts_in показує позицію в черзі 0ms
+ ✓ src/progress/progress.spec.ts > etaText: завжди час, поки обробка триває > done і failed — порожньо 0ms
+ ✓ src/progress/progress.spec.ts > smoothEta > невеликий стрибок угору (≤15 %) гасить, решту пропускає 0ms
+ ✓ src/progress/progress.spec.ts > stageLabel > назва активного рядка, готово, ще немає прогресу 0ms
+ ✓ src/progress/progress.spec.ts > useCountdown > гасить дрібні стрибки ETA угору між подіями 3ms
+ ✓ src/progress/progress.spec.ts > useCountdown > використовує startedAt, коли ETA немає 1ms
+ ✓ src/progress/progress.spec.ts > useCountdown (базово) > ticks every second and updates the text 1ms
+ ✓ src/api/client.spec.ts > upload > posts form with csrf header, reports progress and resolves JSON 55ms
+ ✓ src/api/client.spec.ts > upload > rejects with ApiError and fires onUnauthorized on 401 52ms
+ ✓ src/api/client.spec.ts > upload > на 419 оновлює CSRF-cookie й повторює відправку тієї самої форми один раз 104ms
+ ✓ src/api/client.spec.ts > upload > повторний 419 після оновлення CSRF не зациклюється 102ms
+ ✓ src/api/client.spec.ts > upload > rejects with network_error on transport failure 52ms
+ ✓ src/stores/project.spec.ts > projectScreen > pending → processing 4ms
+ ✓ src/stores/project.spec.ts > projectScreen > running → processing 1ms
+ ✓ src/stores/project.spec.ts > projectScreen > waiting → processing 1ms
+ ✓ src/stores/project.spec.ts > projectScreen > failed без активного тесту → failed 1ms
+ ✓ src/stores/project.spec.ts > projectScreen > failed з активним тестом → processing (учень дограє питання) 0ms
+ ✓ src/stores/project.spec.ts > projectScreen > тест під час обробки лишає processing 0ms
+ ✓ src/stores/project.spec.ts > projectScreen > done без цілі → goal 0ms
+ ✓ src/stores/project.spec.ts > projectScreen > done з активним тестом → quiz 0ms
+ ✓ src/stores/project.spec.ts > projectScreen > після тесту показується ready, потім tabs 1ms
+ ✓ src/stores/project.spec.ts > projectScreen > невідомий статус → processing 0ms
+ ✓ src/stores/project.spec.ts > useProject > submitGoal лише зберігає ціль: роадмап не будується, поки тест не завершено 3ms
+ ✓ src/stores/project.spec.ts > useProject > submitGoal: помилка Laravel лишає чернетку й повертає false 1ms
+ ✓ src/stores/project.spec.ts > useProject > submitGoal з needs_clarification не рахується успіхом 1ms
+ ✓ src/stores/project.spec.ts > useProject > під час обробки ціль працює: екран лишається processing 1ms
+ ✓ src/stores/project.spec.ts > useProject > open refetches project on reconnect 6ms
+ ✓ src/stores/project.spec.ts > useProject > open refetches project when the tab becomes visible 1ms
+ ✓ src/stores/project.spec.ts > useProject > plan_required/goal_unclear from roadmap switch view state to goal form 1ms
+ ✓ src/stores/project.spec.ts > useProject > quiz_active від роадмапу не помилка: перечитує тест і повертає null 1ms
+ ✓ src/stores/project.spec.ts > useProject > інші помилки роадмапу прокидаються 2ms
+ ✓ src/stores/project.spec.ts > useProject > відкриття проєкту з ціллю без тесту → вкладки 1ms
+ ✓ src/stores/project.spec.ts > useProject > відкриття з активним тестом → quiz і крок питань 0ms
+ ✓ src/stores/project.spec.ts > useProject > перезавантаження з ціллю, але без запущеного тесту, веде на крок «темп» 1ms
+ ✓ src/stores/project.spec.ts > useProject > idle-тест із ціллю активний (як у RoadmapController) і запускає GET /quiz 1ms
+ ✓ src/stores/project.spec.ts > useProject > завершений тест → вкладки; недоступний → теж 1ms
+ ✓ src/stores/project.spec.ts > useProject > savePrefs надсилає лише темп, ціль і чернетку не чіпає 1ms
+ ✓ src/stores/project.spec.ts > useProject > done наживо під час тесту: екран переходить на quiz, чернетка сама не йде 1ms
+ ✓ src/stores/project.spec.ts > useProject > done наживо після завершеного тесту: ready, потім tabs 1ms
+ ✓ src/stores/project.spec.ts > useProject > збій GET /plan після done не вішає екран: settleError і повтор 1ms
+ ✓ src/stores/project.spec.ts > useProject > невдалий retry не зупиняє сесію й лишає помилку обробки 1ms
+ ✓ src/stores/project.spec.ts > useProject > обробка впала посеред тесту: екран processing, поки учень не закінчить тест 0ms
+ ✓ src/stores/project.spec.ts > useProject > проєкт, відкритий уже готовим, не показує ready 0ms
+ ✓ src/stores/project.spec.ts > useProject > open з іншим id скидає стан попереднього проєкту 1ms
+ ✓ src/stores/project.spec.ts > useProject > open запам’ятовує останній проєкт 0ms
+ ✓ src/stores/project.spec.ts > useProject > перемикання проєкту під час submitGoal: план B не чіпається 1ms
+ ✓ src/stores/project.spec.ts > useProject > перемикання проєкту під час savePrefs не перезаписує план B 2ms
+ ✓ src/stores/project.spec.ts > useProject > close ховає тост попереднього проєкту 1ms
+ ✓ src/stores/project.spec.ts > useProject > retry перезапускає сесію прогресу з новим проєктом 0ms
+ ✓ src/components/processing/processing.spec.ts > ProgressAside > завжди показує етап і час в одному рядку 27ms
+ ✓ src/components/processing/processing.spec.ts > ProgressAside > aria-live лише на назві етапу, щосекундний таймер не озвучується 4ms
+ ✓ src/components/processing/processing.spec.ts > ProgressAside > кроки й лічильники сховані за «Деталі», кнопка розкриває їх 9ms
+ ✓ src/components/processing/processing.spec.ts > ProgressAside > після done: «Книгу оброблено», без підказки й зміни профілю 5ms
+ ✓ src/components/processing/processing.spec.ts > ProgressAside > «Це не так» повідомляє про бажання змінити профіль 3ms
+ ✓ src/components/processing/processing.spec.ts > ProgressAside > смужка відображає частку виконаних кроків 2ms
+ ✓ src/components/processing/processing.spec.ts > QuizQuestion > після відповіді показує вердикт і цитату, «Далі» ідe далі 5ms
+ ✓ src/components/processing/processing.spec.ts > QuizQuestion > правильна відповідь: «Правильно»; повторний клік ігнорується 6ms
+ ✓ src/components/processing/processing.spec.ts > BookReady > факти, загальний час і тижні 3ms
+ ✓ src/components/processing/processing.spec.ts > BookReady > кількість тем — з графа (після злиття), якщо він уже є 1ms
+ ✓ src/components/processing/processing.spec.ts > BookReady > порівняння «до/після» лише коли значення відрізняється 2ms
+ ✓ src/components/processing/processing.spec.ts > BookReady > резюме тесту: «Знаєте N тем, повторити M, підтягнути K» 2ms
+ ✓ src/components/processing/processing.spec.ts > BookReady > «Відкрити шлях» емітить open 2ms
+ ✓ src/components/processing/processing.spec.ts > BaseQuestions > вибір годин одразу емітить save із повним набором 6ms
+ ✓ src/components/processing/processing.spec.ts > BaseQuestions > свій варіант годин і термін 7ms
+ ✓ src/components/processing/processing.spec.ts > BaseQuestions > мінімальний термін — сьогодні за місцевим часом, а не за UTC 7ms
+ ✓ src/components/processing/processing.spec.ts > BaseQuestions > режим step рендерить лише темп і термін без заголовка й цілі 3ms
+ ✓ src/components/processing/processing.spec.ts > BaseQuestions > ціль зберігається чернеткою за ключем проєкту 5ms
+ ✓ src/components/processing/onboarding.spec.ts > OnboardingFlow > порядок карток: ціль → темп → самооцінка → розділи → питання 52ms
+ ✓ src/components/processing/onboarding.spec.ts > OnboardingFlow > перезавантаження з ціллю без тесту веде на темп 12ms
+ ✓ src/components/processing/onboarding.spec.ts > OnboardingFlow > самооцінка зберігається одразу 18ms
+ ✓ src/components/processing/onboarding.spec.ts > OnboardingFlow > відомі розділи: вибір зберігається одним запитом на «Далі» 18ms
+ ✓ src/components/processing/onboarding.spec.ts > OnboardingFlow > зміст ще не готовий: «Читаю зміст книги…», крок можна пропустити 6ms
+ ✓ src/components/processing/onboarding.spec.ts > OnboardingFlow > «Назад» з темпу повертає ціль із чернеткою 7ms
+ ✓ src/components/processing/onboarding.spec.ts > OnboardingFlow > чернетка цілі зберігається під час набору 4ms
+ ✓ src/components/processing/onboarding.spec.ts > OnboardingFlow > без current і status generating — тиха заглушка «Добираю питання…» 4ms
+ ✓ src/components/processing/onboarding.spec.ts > OnboardingFlow > not_ready — заглушка, не помилка 4ms
+ ✓ src/components/processing/onboarding.spec.ts > OnboardingFlow > відповідь показує вердикт і цитату, «Далі» веде до наступного питання 7ms
+ ✓ src/components/processing/onboarding.spec.ts > OnboardingFlow > усі 12 питань пройдено, книга ще обробляється — «Готуємо ваш шлях», без «Ще питання» 5ms
+ ✓ src/components/processing/onboarding.spec.ts > OnboardingFlow > книгу оброблено: «Готуємо ваш шлях» не каже, що книга обробляється 3ms
+ ✓ src/components/processing/onboarding.spec.ts > OnboardingFlow > книгу оброблено після 5 обов’язкових: поточне питання доповідаємо, далі — одразу шлях 8ms
+ ✓ src/components/processing/onboarding.spec.ts > OnboardingFlow > книгу оброблено до 5 обов’язкових: поточне питання доповідаємо й завершуємо тест 6ms
+ ✓ src/components/processing/onboarding.spec.ts > OnboardingFlow > книгу оброблено, обов’язкові пройдено, а питання на екрані немає: тест завершується сам 3ms
+ ✓ src/components/processing/onboarding.spec.ts > OnboardingFlow > failed → «Не вдалося підготувати питання» і «Повторити» викликає quizMore 4ms
+ ✓ src/components/processing/onboarding.spec.ts > OnboardingFlow > idle-тест: тиха заглушка «Добираю питання…» 14ms
+ ✓ src/components/processing/onboarding.spec.ts > OnboardingFlow > обробка книги впала: лише «Досить», без «Ще питання» і «Повторити» 6ms
+ ✓ src/components/processing/onboarding.spec.ts > OnboardingFlow > обробка впала й тест у статусі failed: теж лише «Досить» 3ms
+ ✓ src/components/processing/onboarding.spec.ts > OnboardingFlow > збій пакета при живій обробці: «Повторити» і «Досить» 6ms
+ ✓ src/components/processing/onboarding.spec.ts > OnboardingFlow > unavailable → пропуск тесту: «Готуємо ваш шлях» 13ms
+ ✓ src/components/processing/onboarding.spec.ts > OnboardingFlow > на заглушці «Добираю питання…» опитує сервер кожні 4 секунди 7ms
+ ✓ src/views/ProjectView.spec.ts > ProjectView > книга в обробці → панель і базові питання 68ms
+ ✓ src/views/ProjectView.spec.ts > ProjectView > готова книга з ціллю → вкладки 21ms
+ ✓ src/views/tabs/PathTab.spec.ts > вкладка «Шлях» > /projects/p1 веде на /path; показує наступну тему, етап із назвою параграфа й блок «Вже знаю» 76ms
+ ✓ src/views/ProjectView.spec.ts > ProjectView > готова книга без цілі → картка цілі; відправка веде до карток і тесту 36ms
+ ✓ src/views/ProjectView.spec.ts > ProjectView > goal_unclear після тесту → картка цілі; нова ціль веде далі 23ms
+ ✓ src/views/ProjectView.spec.ts > ProjectView > обробка завершилась посеред карток → панель прогресу лишається з «Книгу оброблено» 23ms
+ ✓ src/views/ProjectView.spec.ts > ProjectView > failed + retryable → «Спробувати ще раз» викликає retry 10ms
+ ✓ src/views/ProjectView.spec.ts > ProjectView > failed без retry → «Завантажити книгу знову» відкриває завантаження 11ms
+ ✓ src/views/ProjectView.spec.ts > ProjectView > «Це не так» → 409 reupload_required відкриває завантаження з протилежним профілем 23ms
+ ✓ src/views/ProjectView.spec.ts > ProjectView > після повторного завантаження пропонує видалити старий проєкт 32ms
+ ✓ src/views/ProjectView.spec.ts > ProjectView > помилка відкриття показує повідомлення з повтором 10ms
+ ✓ src/views/tabs/MapTab.spec.ts > вкладка «Карта книги» > малює розділи й картки зі станами: знаю, у шляху, поза шляхом; «Інше» в кінці 156ms
+ ✓ src/views/tabs/MapTab.spec.ts > вкладка «Карта книги» > шари вимкнені: ребер немає; ввімкнення шару малює його ребра 32ms
+ ✓ src/views/tabs/PathTab.spec.ts > вкладка «Шлях» > інші вкладки показують заглушки 101ms
+ ✓ src/views/tabs/PathTab.spec.ts > вкладка «Шлях» > «Я це вже знаю» надсилає відмітку, тост і оновлює роадмап 17ms
+ ✓ src/views/tabs/PathTab.spec.ts > вкладка «Шлях» > «Я це вже знаю»: тема лишається в етапі з позначкою, наступна — інша, одразу 54ms
+ ✓ src/views/tabs/MapTab.spec.ts > вкладка «Карта книги» > тап по картці відкриває ?topic= і лишає лише інцидентні ребра 67ms
+ ✓ src/views/tabs/MapTab.spec.ts > вкладка «Карта книги» > пошук підсвічує збіги й веде до теми 38ms
+ ✓ src/views/tabs/MapTab.spec.ts > вкладка «Карта книги» > пошук без збігів — підказка 19ms
+ ✓ src/views/tabs/MapTab.spec.ts > вкладка «Карта книги» > кнопки масштабу міняють перетворення дошки 27ms
+ ✓ src/stores/quiz.spec.ts > стор: тест рівня > подія .quiz оновлює current 16ms
+ ✓ src/stores/quiz.spec.ts > стор: тест рівня > наздоганяє після reconnect і повернення вкладки 2ms
+ ✓ src/stores/quiz.spec.ts > стор: тест рівня > quizAnswer надсилає id поточного питання й оновлює стан з відповіді 1ms
+ ✓ src/stores/quiz.spec.ts > стор: тест рівня > відповідь для іншого проєкту після await ігнорується 1ms
+ ✓ src/stores/quiz.spec.ts > стор: тест рівня > подія старого проєкту після переходу не міняє стан 1ms
+ ✓ src/stores/quiz.spec.ts > стор: тест рівня > no_question перечитує тест і прокидає помилку 1ms
+ ✓ src/stores/quiz.spec.ts > стор: тест рівня > quizMore і quizFinish застосовують відповідь 1ms
+ ✓ src/views/tabs/PathTab.spec.ts > вкладка «Шлях» > ?topic= відкриває шторку теми; закриття прибирає query 73ms
+ ✓ src/views/tabs/PathTab.spec.ts > вкладка «Шлях» > «Темп і термін» — BaseQuestions без заголовка обробки й без цілі 19ms
+ ✓ src/views/tabs/PathTab.spec.ts > вкладка «Шлях» > меню закривається на Esc і клік поза ним 18ms
+ ✓ src/views/tabs/PathTab.spec.ts > вкладка «Шлях» > Esc закриває лише верхню шторку 38ms
+ ✓ src/views/tabs/MapTab.spec.ts > вкладка «Карта книги» > колесо масштабує дошку 50ms
+ ✓ src/views/tabs/MapTab.spec.ts > вкладка «Карта книги» > роадмап без цілі (null) не блокує карту 13ms
+ ✓ src/views/tabs/MapTab.spec.ts > вкладка «Карта книги» > порожній граф — пояснення 21ms
+ ✓ src/views/tabs/PathTab.spec.ts > вкладка «Шлях» > Esc закриває шторку 49ms
+ ✓ src/views/tabs/PathTab.spec.ts > вкладка «Шлях» > усі теми етапів відмічені → повідомлення, етапи лишаються 18ms
+ ✓ src/views/tabs/PathTab.spec.ts > вкладка «Шлях» > порожній шлях → «У шляху немає тем» 15ms
+ ✓ src/views/tabs/PathTab.spec.ts > вкладка «Шлях» > попередження й fits_deadline=false показуються плашкою 34ms
+ ✓ src/views/tabs/PathTab.spec.ts > вкладка «Шлях» > ?skill= підсвічує теми навички й дає прибрати підсвічування 11ms
+ ✓ src/views/tabs/MapTab.spec.ts > вкладка «Карта книги» > помилка завантаження — «Повторити» 66ms
+ ✓ src/views/tabs/MapTab.spec.ts > вкладка «Карта книги» > шторка теми не перебудовує карту > відкриття, закриття й проміжні ширини анімації не міняють розкладку й масштаб 96ms
+ ✓ src/views/tabs/PathTab.spec.ts > вкладка «Шлях» > видалення проєкту: підтвердження → remove → бібліотека 46ms
+ ✓ src/views/tabs/PathTab.spec.ts > вкладка «Шлях» > перейменування: Enter → PATCH 31ms
+ ✓ src/components/BookReader.spec.ts > BookReader > показує сторінки оригінального PDF і дочитує далі 64ms
+ ✓ src/components/BookReader.spec.ts > BookReader > EPUB читається текстом сторінок; кілька діапазонів — перемикач 35ms
+ ✓ src/components/TopicCheck.spec.ts > TopicCheck > питання по одному, вердикт зі сторінкою, висновок і «Я це вже знаю» 161ms
+ ✓ src/components/TopicCheck.spec.ts > TopicCheck > слабке місце: без «Я це вже знаю», зі сторінками для читання 76ms
+ ✓ src/components/TopicCheck.spec.ts > TopicCheck > відповідь попереднього запуску не потрапляє у знову відкрите вікно 7ms
+ ✓ src/views/tabs/SkillsTab.spec.ts > вкладка «Навички» > картки відсортовані за ordinal; навичка без запису — «Поза ціллю» 53ms
+ ✓ src/views/tabs/SkillsTab.spec.ts > вкладка «Навички» > порожній список навичок — пояснення 23ms
+ ✓ src/components/BookReader.spec.ts > BookReader > кінець книги й помилки 25ms
+ ✓ src/components/BookReader.spec.ts > BookReader > відповідь старого діапазону не потрапляє на екран, а її PDF закривається 30ms
+ ✓ src/components/BookReader.spec.ts > BookReader > закриття посеред малювання не дає помилки; збій PDF.js → текст сторінок 34ms
+ ✓ src/views/tabs/MapTab.spec.ts > вкладка «Карта книги» > шторка теми не перебудовує карту > глибоке посилання з ?topic при вузькому вікні дає ту саму розкладку, що й без шторки 75ms
+ ✓ src/views/tabs/MapTab.spec.ts > вкладка «Карта книги» > шторка теми не перебудовує карту > вибір у пошуку: focusOn враховує місце під шторку й переживає звуження 73ms
+ ✓ src/views/tabs/SkillsTab.spec.ts > вкладка «Навички» > помилка завантаження — «Повторити» 28ms
+ ✓ src/views/tabs/SkillsTab.spec.ts > вкладка «Навички» > клік по картці відкриває шторку; «Показати на шляху» веде на /path?skill= 100ms
+ ✓ src/views/tabs/SkillsTab.spec.ts > вкладка «Навички» > тема у розгорнутій картці замінює skillSheet на topic 74ms
+ ✓ src/views/tabs/ReportTab.spec.ts > вкладка «Звіт» > воронка, вартість і профіль 137ms
+ ✓ src/views/tabs/ReportTab.spec.ts > вкладка «Звіт» > таблиця за розділами, типи одиниць і попередження 46ms
+ ✓ src/views/tabs/ReportTab.spec.ts > вкладка «Звіт» > без попереджень — пояснення 10ms
+ ✓ src/views/tabs/ReportTab.spec.ts > вкладка «Звіт» > помилка завантаження — «Повторити» 65ms
+ ✓ src/stores/known.spec.ts > useKnown > known береться з plan.overrides.known 16ms
+ ✓ src/stores/known.spec.ts > useKnown > оптимістично оновлює стан; два mark виконуються послідовно й дають один loadRoadmap 58ms
+ ✓ src/stores/known.spec.ts > useKnown > помилка відкатує стан і показує тост 6ms
+ ✓ src/stores/known.spec.ts > useKnown > markWithUndo: тост і «Скасувати» повертає лише змінені теми 2ms
+ ✓ src/stores/known.spec.ts > useKnown > «Скасувати» після перемикання проєкту нічого не робить з іншим проєктом 2ms
+ ✓ src/stores/known.spec.ts > useKnown > markWithUndo без змін: ні запиту, ні тосту 1ms
+ ✓ src/lib/stages.spec.ts > stageTitles > зберігає змістовний title 2ms
+ ✓ src/lib/stages.spec.ts > stageTitles > порожній title → назва параграфа першої сфери 1ms
+ ✓ src/lib/stages.spec.ts > stageTitles > «РОЗДІЛ 1» → назва параграфа 0ms
+ ✓ src/lib/stages.spec.ts > stageTitles > порожній вузол → найглибший непорожній предок 0ms
+ ✓ src/lib/stages.spec.ts > stageTitles > без вузла дерева → бере назву теми всередині або «Етап N» 0ms
+ ✓ src/lib/stages.spec.ts > stageTitles > прибирає «Глава N», «Unit N», «Приложение» та не чіпає змістовні слова типу «Модуль числа» 1ms
+ ✓ src/lib/stages.spec.ts > stageTitles > розбиті сусіди з різними темами беруть назви тем усередині без «частина N» 2ms
+ ✓ src/lib/stages.spec.ts > stageTitles > однакові сусіди з однаковими темами отримують «частина N» як запасний варіант 0ms
+ ✓ src/App.spec.ts > guard > гість на / потрапляє на /login?next=/ 35ms
+ ✓ src/App.spec.ts > guard > гість на /projects/7/map зберігає next 5ms
+ ✓ src/App.spec.ts > guard > користувач із сесією бачить бібліотеку, а /login веде за next 57ms
+ ✓ src/App.spec.ts > guard > невідомий шлях редіректить на / 10ms
+ ✓ src/App.spec.ts > safeNext > /projects/1 → /projects/1 0ms
+ ✓ src/App.spec.ts > safeNext > //evil.com → / 0ms
+ ✓ src/App.spec.ts > safeNext > https://evil.com → / 0ms
+ ✓ src/App.spec.ts > safeNext > undefined → / 0ms
+ ✓ src/App.spec.ts > safeNext > /a → / 0ms
+ ✓ src/App.spec.ts > глобальні обробники > 401 під час роботи скидає користувача й веде на вхід із next 9ms
+ ✓ src/App.spec.ts > глобальні обробники > 503 knowledge_unavailable показує банер, «Повторити» перезавантажує 35ms
+ ✓ src/realtime/echo.spec.ts > echo > subscribes to the private project channel and leaves on unsubscribe 2ms
+ ✓ src/realtime/echo.spec.ts > echo > кілька підписників: leave лише після відписки останнього 1ms
+ ✓ src/realtime/echo.spec.ts > echo > authorizes channels via fetch with the CSRF header 2ms
+ ✓ src/realtime/echo.spec.ts > echo > fires onReconnect only after a disconnect, not on the first connect 1ms
+ ✓ src/realtime/echo.spec.ts > echo > fires onReconnect after a transient connected -> connecting -> connected drop 0ms
+ ✓ src/components/UploadOverlay.spec.ts > UploadOverlay > відхиляє .txt без запиту 26ms
+ ✓ src/components/UploadOverlay.spec.ts > UploadOverlay > приймає book.epub з MIME «application/octet-stream» за розширенням 8ms
+ ✓ src/components/UploadOverlay.spec.ts > UploadOverlay > приймає BOOK.EPUB з MIME «» за розширенням 5ms
+ ✓ src/components/UploadOverlay.spec.ts > UploadOverlay > приймає scan.PDF з MIME «application/octet-stream» за розширенням 4ms
+ ✓ src/components/UploadOverlay.spec.ts > UploadOverlay > відхиляє файл понад 200 МБ без запиту 24ms
+ ✓ src/components/UploadOverlay.spec.ts > UploadOverlay > показує message з 422 scan_not_supported 7ms
+ ✓ src/components/UploadOverlay.spec.ts > UploadOverlay > надсилає profile auto за замовчуванням і емітить created 25ms
+ ✓ src/components/UploadOverlay.spec.ts > UploadOverlay > передає profile з пропса 3ms
+ ✓ src/stores/library.spec.ts > useLibrary > load() двічі підписує кожен незавершений проєкт один раз 17ms
+ ✓ src/stores/library.spec.ts > useLibrary > подія done відписує канал 1ms
+ ✓ src/stores/library.spec.ts > useLibrary > load() відписує завершені й зниклі проєкти 1ms
+ ✓ src/stores/library.spec.ts > useLibrary > unwatchAll відписує все 1ms
+ ✓ src/stores/library.spec.ts > useLibrary > пізній load() після unwatchAll не підписується 1ms
+ ✓ src/stores/auth.spec.ts > auth store > init: GET /me заповнює користувача й ставить ready 16ms
+ ✓ src/stores/auth.spec.ts > auth store > init: 401 дає user=null, ready=true 1ms
+ ✓ src/stores/auth.spec.ts > auth store > verify не надсилає device_name і зберігає користувача 1ms
+ ✓ src/stores/auth.spec.ts > auth store > verify: 422 device_name_required дає підказку про SANCTUM_STATEFUL_DOMAINS 1ms
+ ✓ src/stores/auth.spec.ts > auth store > verify: invalid_code показує повідомлення API 1ms
+ ✓ src/stores/auth.spec.ts > auth store > requestCode: 429 повертає retryAfter 0ms
+ ✓ src/stores/auth.spec.ts > auth store > requestCode: успіх 0ms
+ ✓ src/stores/auth.spec.ts > auth store > logout скидає користувача 1ms
+ ✓ src/components/path/StageList.spec.ts > StageList: позначки тесту > «повторення» для marks.review і «слабке місце» для marks.focus 41ms
+ ✓ src/components/path/StageList.spec.ts > StageList: позначки тесту > без marks позначок немає 8ms
+ ✓ src/components/path/StageList.spec.ts > StageList: позначки тесту > знайома тема лишається у своєму етапі з позначкою «Знаю» 5ms
+ ✓ src/components/path/StageList.spec.ts > StageList: позначки тесту > етап, де все знайоме, позначено галочкою без «Я знаю весь етап» 13ms
+ ✓ src/components/path/StageList.spec.ts > StageList: позначки тесту > новий поточний етап розгортається 29ms
+ ✓ src/components/ContinueCard.spec.ts > ContinueCard > показує етап і час із роадмапу 20ms
+ ✓ src/components/ContinueCard.spec.ts > ContinueCard > пропускає відмічені теми: наступний етап — перший із невивченими 4ms
+ ✓ src/components/ContinueCard.spec.ts > ContinueCard > на 409 пропонує «Скласти шлях» 12ms
+ ✓ src/views/LoginView.spec.ts > LoginView > на кроці коду «Надіслати ще раз» заблокована на 60 с 87ms
+ ✓ src/views/LoginView.spec.ts > LoginView > 429 на кроці пошти блокує кнопку на retry_after і прибирає подвійну крапку 7ms
+ ✓ src/components/skills/SkillCard.spec.ts > SkillCard > показує дві смужки «Зараз» і «Після шляху» з відсотками 33ms
+ ✓ src/components/skills/SkillCard.spec.ts > SkillCard > без запису в roadmap.skills показує «Поза ціллю» замість смужок 3ms
+ ✓ src/components/skills/SkillCard.spec.ts > SkillCard > › розгортає теми; відома тема позначена; клік по темі емітить open-topic 8ms
+ ✓ src/components/skills/SkillCard.spec.ts > SkillCard > клік по тілу картки емітить open 2ms
+ ✓ src/components/Toast.spec.ts > Toast > «Скасувати» викликає callback і ховає тост 23ms
+ ✓ src/components/Toast.spec.ts > Toast > сам зникає за 6000 мс; новий тост замінює попередній 3ms
+ ✓ src/components/Toast.spec.ts > Toast > альбомна: поки відкрита бічна шторка, тост центрується ліворуч від неї 8ms
+ ✓ src/components/Toast.spec.ts > Toast > портрет: нижня шторка не зсуває тост убік 4ms
+ ✓ src/lib/drafts.spec.ts > drafts > зберігає й повертає чернетку цілі за ключем проєкту 2ms
+ ✓ src/lib/drafts.spec.ts > drafts > порожня чернетка видаляє ключ 0ms
+ ✓ src/lib/drafts.spec.ts > drafts > before-хвилини: число за ключем проєкту 0ms
+ ✓ src/lib/drafts.spec.ts > drafts > битий запис before ігнорується 0ms
+ ✓ src/lib/drafts.spec.ts > drafts > переживає виняток localStorage 1ms
+ ✓ src/progress/useProgress.spec.ts > useProgress > ignores stale and duplicate seq events 4ms
+ ✓ src/progress/useProgress.spec.ts > useProgress > refetches on reconnect and applies the result 54ms
+ ✓ src/progress/useProgress.spec.ts > useProgress > resubscribes when projectId changes and cleans up on stop 1ms
+ ✓ src/lib/lib.spec.ts > plural > 1 → 1 тема 1ms
+ ✓ src/lib/lib.spec.ts > plural > 2 → 2 теми 0ms
+ ✓ src/lib/lib.spec.ts > plural > 5 → 5 тем 0ms
+ ✓ src/lib/lib.spec.ts > plural > 11 → 11 тем 0ms
+ ✓ src/lib/lib.spec.ts > plural > 21 → 21 тема 0ms
+ ✓ src/lib/lib.spec.ts > plural > 22 → 22 теми 0ms
+ ✓ src/lib/lib.spec.ts > plural > 112 → 112 тем 0ms
+ ✓ src/lib/lib.spec.ts > minutesText > без «≈» за вимогою 0ms
+ ✓ src/lib/lib.spec.ts > minutesText > години й хвилини 1ms
+ ✓ src/lib/lib.spec.ts > minutesText > рівні години 0ms
+ ✓ src/lib/lib.spec.ts > minutesText > менше години 0ms
+ ✓ src/lib/lib.spec.ts > minutesText > нуль і дробове округлюється 0ms
+ ✓ src/lib/lib.spec.ts > coverColor > стабільний для того ж id 0ms
+ ✓ src/lib/lib.spec.ts > coverColor > дає різні пари для різних id 0ms
+ ✓ src/components/CodeInput.spec.ts > CodeInput > вставка «123456» заповнює шість полів і емітить complete 24ms
+ ✓ src/components/CodeInput.spec.ts > CodeInput > ввід цифр переводить фокус уперед і емітить complete після шостої 7ms
+ ✓ src/components/CodeInput.spec.ts > CodeInput > Backspace у порожньому полі переводить фокус назад 3ms
+ ✓ src/components/CodeInput.spec.ts > CodeInput > нецифрові символи ігноруються 4ms
+ ✓ src/progress/counts.spec.ts > countLines > український відмінок і порядок рядків 2ms
+ ✓ src/progress/counts.spec.ts > countLines > показує лише наявні ключі, null пропускає 0ms
+ ✓ src/progress/counts.spec.ts > countLines > зв'язки: достатньо одного з двох ключів 0ms
+ ✓ src/progress/counts.spec.ts > countLines > порожні лічильники → порожній список 0ms
+ ✓ src/lib/pages.spec.ts > readingRanges > зливає перекриті й сусідні сторінки, сортує 2ms
+ ✓ src/lib/pages.spec.ts > readingRanges > порожні й биті діапазони відкидаються 0ms
+
+ Test Files  32 passed (32)
+      Tests  298 passed (298)
+   Start at  16:29:12
+   Duration  4.50s (environment 67%, tests 12%, transform 10%, import 10%)
+
+Environment  jsdom was created 32 times · 23.07s total, 67% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments
+
